@@ -1,0 +1,2 @@
+A compiler translates the entire source code at once into a separate executable file, while
+an interpreter translates and executes the code line by line
