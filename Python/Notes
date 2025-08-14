@@ -1,2 +1,12 @@
+Compiler vs Interpreter
 A compiler translates the entire source code at once into a separate executable file, while
 an interpreter translates and executes the code line by line
+
+variable:
+A variable in programming is like a container where you store data so you can use it later.
+name = "Amar"     # storing a string
+age = 25          # storing a number
+is_dev = True     # storing a boolean
+print(name)       # Output: Amar
+print(age)        # Output: 25
+

@@ -1,0 +1,61 @@
+For web scraping in Python, here are the most commonly used libraries and their purposes:
+
+**1. `requests`** – To send HTTP requests and get web page content.
+
+```bash
+pip install requests
+```
+
+**2. `BeautifulSoup` (from `bs4`)** – To parse and extract data from HTML or XML.
+
+```bash
+pip install beautifulsoup4
+```
+
+**3. `lxml`** – A fast HTML/XML parser (optional but faster than the default parser).
+
+```bash
+pip install lxml
+```
+
+**4. `Selenium`** – For scraping dynamic (JavaScript-rendered) websites.
+
+```bash
+pip install selenium
+```
+
+**5. `playwright`** – A modern alternative to Selenium for controlling browsers.
+
+```bash
+pip install playwright
+```
+
+*(Run `playwright install` after installing.)*
+
+**6. `Scrapy`** – A powerful scraping framework for large-scale projects.
+
+```bash
+pip install scrapy
+```
+
+**7. `pandas`** – To store scraped data in tables (DataFrames) for analysis.
+
+```bash
+pip install pandas
+```
+
+---
+
+✅ **Quick Example with `requests` + `BeautifulSoup`**
+
+```python
+import requests
+from bs4 import BeautifulSoup
+
+url = "https://example.com"
+response = requests.get(url)
+soup = BeautifulSoup(response.text, "html.parser")
+
+print(soup.title.text)
+```
+
