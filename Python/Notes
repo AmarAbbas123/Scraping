@@ -4,9 +4,113 @@ an interpreter translates and executes the code line by line
 
 variable:
 A variable in programming is like a container where you store data so you can use it later.
+🔹 e.g:
 name = "Amar"     # storing a string
 age = 25          # storing a number
 is_dev = True     # storing a boolean
 print(name)       # Output: Amar
 print(age)        # Output: 25
+
+List:
+list is a collection of items stored in a single variable, and it’s ordered, changeable, and allows duplicates.
+e.g:
+🔹 Creating a List
+fruits = ["apple", "banana", "cherry"]
+numbers = [10, 20, 30, 40]
+mixed = [1, "hello", True, 3.14]
+
+🔹 Accessing List Items
+print(fruits[0])   # First item → apple
+print(fruits[-1])  # Last item → cherry
+
+🔹 Modifying a List
+fruits[1] = "orange"  # Change banana to orange
+fruits.append("mango")  # Add an item at the end
+fruits.insert(1, "kiwi") # Add kiwi at index 1
+fruits.remove("apple")   # Remove apple
+print(fruits)
+
+Tuple:
+tuple is like a list, but with one big difference: tuples are immutable, meaning you can’t change their values after creation.
+
+🔹 Creating a Tuple;
+# Using parentheses
+my_tuple = ("apple", "banana", "cherry")
+# Without parentheses (optional)
+another_tuple = 1, 2, 3
+# Single-item tuple (needs a comma)
+single_item = ("hello",)
+print(type(single_item))  # <class 'tuple'>
+
+🔹 Accessing Tuple Items
+fruits = ("apple", "banana", "cherry")
+print(fruits[0])   # apple
+print(fruits[-1])  # cherry
+
+Set:
+a set is a collection of unordered, unique elements.
+
+🔹 Creating a Set
+my_set = {1, 2, 3, 3, 2}
+print(my_set)  # Output: {1, 2, 3} → duplicates removed
+
+another_set = set([4, 5, 6])
+print(another_set)
+
+🔹 Adding & Removing Items
+fruits = {"apple", "banana"}
+fruits.add("cherry")       # Add a single element
+fruits.update(["mango", "orange"])  # Add multiple elements
+fruits.remove("banana")    # Remove element (error if not found)
+fruits.discard("kiwi")     # Remove element (no error if not found)
+print(fruits)
+
+Dictionary:
+a dictionary is a collection of key–value pairs.
+
+🔹 Creating a Dictionary
+# Using curly braces
+person = {
+    "name": "Amar",
+    "age": 25,
+    "is_dev": True
+}
+
+# Using dict() constructor
+data = dict(city="Lahore", country="Pakistan")
+
+🔹 Accessing Values
+print(person["name"])       # Amar
+print(person.get("age"))    # 25
+
+Numeric:
+numeric data types are the types that store numbers.
+There are three main numeric types:
+
+:
+
+🔹 1. int → Integer numbers
+Whole numbers (positive, negative, or zero) without decimals.
+x = 10
+y = -5
+z = 0
+print(type(x))  # <class 'int'>
+
+🔹 2. float → Floating-point numbers
+Numbers with decimal points.
+a = 3.14
+b = -2.5
+print(type(a))  # <class 'float'>
+
+
+🔹 3. complex → Complex numbers
+Numbers with a real and imaginary part.
+c = 2 + 3j
+print(type(c))  # <class 'complex'>
+print(c.real)   # 2.0
+print(c.imag)   # 3.0
+
+
+
+
 
