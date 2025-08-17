@@ -58,4 +58,5 @@ soup = BeautifulSoup(response.text, "html.parser")
 
 print(soup.title.text)
 ```
-
+Run scrapy file
+scrapy crawl blockchain_games -O blockchain_games.csv  
