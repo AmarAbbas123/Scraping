@@ -58,5 +58,10 @@ soup = BeautifulSoup(response.text, "html.parser")
 
 print(soup.title.text)
 ```
-Run scrapy file
+
+✅ Scrapy 
+Create a Scrapy project
+scrapy startproject myproject
+
+Run Scrapy project and save scraped data to CSV / JSON
 scrapy crawl blockchain_games -O blockchain_games.csv  
